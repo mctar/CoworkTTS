@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pocket-tts": {
+      "command": "{{INSTALL_DIR}}/.venv/bin/python",
+      "args": ["{{INSTALL_DIR}}/mcp_server.py"]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "pocket-tts",
+  "description": "Local text-to-speech via Kyutai pocket-tts: type any language, hear it spoken in English, French, German, Italian, Portuguese, or Spanish on your Mac. Stdio MCP server with structured tools (speak, synthesize_to_wav, list_voices, register_voice).",
+  "version": "0.1.0",
+  "author": {
+    "name": "pocket-tts-mac"
+  },
+  "license": "MIT",
+  "keywords": ["tts", "text-to-speech", "kyutai", "local", "multilingual"]
+}

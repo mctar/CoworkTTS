@@ -1,0 +1,9 @@
+{
+  "name": "pocket-tts",
+  "version": "0.2.0",
+  "description": "Local text-to-speech via Kyutai pocket-tts: type any language, hear it spoken in English, French, German, Italian, Portuguese, or Spanish on your Mac. Uses a file-drop bridge — no MCP server, no network.",
+  "author": {
+    "name": "pocket-tts-mac"
+  },
+  "keywords": ["tts", "text-to-speech", "kyutai", "local", "multilingual"]
+}
